@@ -1,869 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Vinayk Kumar - Computer Science Student Portfolio">
-
-    <meta name="author"
-        content="Vinayk Kumar">
-
-    <title>Vinayk Kumar | Portfolio</title>
-
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vinayk Kumar - Computer Science Student Portfolio">
+<meta name="author" content="Vinayk Kumar">
+<title>Vinayk Kumar | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-
-
 <body>
-
-
-    <!-- =========================
-         NAVIGATION
-    ========================== -->
-
-    <nav>
-
-        <div class="nav-container">
-
-            <a href="#home" class="logo">
-                Vinayk<span>.</span>
-            </a>
-
-            <ul class="nav-links">
-
-                <li>
-                    <a href="#home">Home</a>
-                </li>
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#skills">Skills</a>
-                </li>
-
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </nav>
-
-
-
-    <!-- =========================
-         HERO SECTION
-    ========================== -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <p style="color:#8c82ff; font-weight:600;">
-                👋 Welcome to my website
-            </p>
-
-            <h1>
-                Hi, I'm
-                <span>Vinayk Kumar</span>
-            </h1>
-
-            <p>
-                A passionate Computer Science student who loves
-                technology, programming and building modern
-                digital experiences.
-            </p>
-
-
-            <div class="hero-buttons">
-
-                <a href="#projects"
-                    class="btn btn-primary">
-
-                    <i class="fa-solid fa-code"></i>
-
-                    View My Projects
-
-                </a>
-
-
-                <a href="#contact"
-                    class="btn btn-secondary">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    Contact Me
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         ABOUT SECTION
-    ========================== -->
-
-    <section id="about">
-
-        <div class="container">
-
-            <div class="section-title">
-
-                <h2>About Me</h2>
-
-                <p>
-                    Get to know me and my journey in technology.
-                </p>
-
-            </div>
-
-
-            <div class="about">
-
-
-                <div class="about-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
-                        alt="Computer Science workspace">
-
-                </div>
-
-
-
-                <div class="about-content">
-
-                    <h2>
-                        Building Ideas Into
-                        <span style="color:#7c6cff;">
-                            Reality
-                        </span>
-                    </h2>
-
-
-                    <p>
-                        I'm Vinayk Kumar, a Computer Science
-                        enthusiast interested in software
-                        development, web technologies and
-                        programming.
-                    </p>
-
-
-                    <p>
-                        I enjoy learning new technologies and
-                        turning ideas into useful and visually
-                        appealing projects.
-                    </p>
-
-
-                    <a href="#contact"
-                        class="btn btn-primary">
-
-                        Let's Connect
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-<!-- =========================
-     SKILLS SECTION
-========================== -->
+<div id="loader"><div class="loader-ring"></div><p>Vinayk<span>.</span></p><div class="loader-bar"><i></i></div></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<nav>
+  <div class="nav-container">
+    <a href="#home" class="logo">Vinayk<span>.</span></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="hero-hello">👋 Welcome to my website</p>
+    <h1><span class="line">Hi, I'm</span> <span class="line grad">Vinayk Kumar</span></h1>
+    <p class="hero-sub">A passionate Computer Science student who loves technology, programming and building modern digital experiences.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary magnetic"><i class="fa-solid fa-code"></i> View My Projects</a>
+      <a href="#contact" class="btn btn-secondary magnetic"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-title reveal"><h2>About Me</h2><p>Get to know me and my journey in technology.</p></div>
+    <div class="about">
+      <div class="about-image reveal tilt"><img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80" alt="Computer Science workspace"></div>
+      <div class="about-content reveal">
+        <h2>Building Ideas Into <span class="grad">Reality</span></h2>
+        <p>I'm Vinayk Kumar, a Computer Science enthusiast interested in software development, web technologies and programming.</p>
+        <p>I enjoy learning new technologies and turning ideas into useful and visually appealing projects.</p>
+        <a href="#contact" class="btn btn-primary magnetic">Let's Connect</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="skills">
-
-    <div class="container">
-
-        <div class="section-title">
-            <h2>My Skills</h2>
-            <p>
-                Technologies, tools and concepts I'm currently learning
-                and using in my projects.
-            </p>
-        </div>
-
-        <div class="skills-grid">
-
-            <!-- HTML -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-brands fa-html5"></i>
-                </div>
-                <h3>HTML5</h3>
-                <p>Building clean, structured and semantic web pages.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- CSS -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-brands fa-css3-alt"></i>
-                </div>
-                <h3>CSS3</h3>
-                <p>Creating responsive and attractive user interfaces.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- JavaScript -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-brands fa-js"></i>
-                </div>
-                <h3>JavaScript</h3>
-                <p>Adding interactivity and dynamic website features.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- Python -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-brands fa-python"></i>
-                </div>
-                <h3>Python</h3>
-                <p>Learning programming, automation and problem solving.</p>
-                <span class="skill-level">Beginner</span>
-            </div>
-
-            <!-- C Programming -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-solid fa-code"></i>
-                </div>
-                <h3>C Programming</h3>
-                <p>Learning programming fundamentals and logic building.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- Git -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-brands fa-git-alt"></i>
-                </div>
-                <h3>Git</h3>
-                <p>Tracking changes and managing project versions.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- GitHub -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-brands fa-github"></i>
-                </div>
-                <h3>GitHub</h3>
-                <p>Hosting and managing projects using repositories.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- VS Code -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-solid fa-laptop-code"></i>
-                </div>
-                <h3>VS Code</h3>
-                <p>Using modern development tools for coding projects.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- Web Development -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-solid fa-globe"></i>
-                </div>
-                <h3>Web Development</h3>
-                <p>Building responsive and modern websites.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- Responsive Design -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-solid fa-mobile-screen"></i>
-                </div>
-                <h3>Responsive Design</h3>
-                <p>Creating websites that work on mobile and desktop.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- Problem Solving -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-solid fa-lightbulb"></i>
-                </div>
-                <h3>Problem Solving</h3>
-                <p>Developing logical solutions for programming problems.</p>
-                <span class="skill-level">Learning</span>
-            </div>
-
-            <!-- AI Awareness -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fa-solid fa-brain"></i>
-                </div>
-                <h3>AI & Deepfake Awareness</h3>
-                <p>Learning about AI-generated content and digital safety.</p>
-                <span class="skill-level">Exploring</span>
-            </div>
-
-        </div>
-
+  <div class="container">
+    <div class="section-title reveal"><h2>My Skills</h2><p>Technologies, tools and concepts I'm currently learning and using in my projects.</p></div>
+    <div class="skills-grid">
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-brands fa-html5"></i></div><h3>HTML5</h3><p>Building clean, structured and semantic web pages.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div><h3>CSS3</h3><p>Creating responsive and attractive user interfaces.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-brands fa-js"></i></div><h3>JavaScript</h3><p>Adding interactivity and dynamic website features.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-brands fa-python"></i></div><h3>Python</h3><p>Learning programming, automation and problem solving.</p><span class="skill-level">Beginner</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-solid fa-code"></i></div><h3>C Programming</h3><p>Learning programming fundamentals and logic building.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div><h3>Git</h3><p>Tracking changes and managing project versions.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-brands fa-github"></i></div><h3>GitHub</h3><p>Hosting and managing projects using repositories.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div><h3>VS Code</h3><p>Using modern development tools for coding projects.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-solid fa-globe"></i></div><h3>Web Development</h3><p>Building responsive and modern websites.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div><h3>Responsive Design</h3><p>Creating websites that work on mobile and desktop.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-solid fa-lightbulb"></i></div><h3>Problem Solving</h3><p>Developing logical solutions for programming problems.</p><span class="skill-level">Learning</span></div>
+      <div class="skill-card tilt reveal"><div class="skill-icon"><i class="fa-solid fa-brain"></i></div><h3>AI &amp; Deepfake Awareness</h3><p>Learning about AI-generated content and digital safety.</p><span class="skill-level">Exploring</span></div>
     </div>
-
+  </div>
 </section>
- 
 
-
-    <!-- =========================
-         TECHNOLOGIES
-    ========================== -->
-
-    <section>
-
-        <div class="container">
-
-            <div class="section-title">
-
-                <h2>Technologies</h2>
-
-                <p>
-                    Tools I'm working with.
-                </p>
-
-            </div>
-
-
-            <div class="skills">
-
-                <span class="skill">HTML5</span>
-
-                <span class="skill">CSS3</span>
-
-                <span class="skill">JavaScript</span>
-
-                <span class="skill">Python</span>
-
-                <span class="skill">Git</span>
-
-                <span class="skill">GitHub</span>
-
-                <span class="skill">VS Code</span>
-
-                <span class="skill">
-                    Web Development
-                </span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =========================
-     PROJECTS SECTION
-========================== -->
+<section>
+  <div class="container">
+    <div class="section-title reveal"><h2>Technologies</h2><p>Tools I'm working with.</p></div>
+    <div class="skills reveal">
+      <span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">VS Code</span><span class="skill">Web Development</span>
+    </div>
+  </div>
+</section>
 
 <section id="projects">
+  <div class="container">
+    <div class="section-title reveal"><h2>My Projects</h2><p>Innovative projects I'm building while learning programming and web development.</p></div>
+    <div class="projects">
 
-    <div class="container">
-
-        <div class="section-title">
-            <h2>My Projects</h2>
-            <p>
-                Innovative projects I'm building while learning
-                programming and web development.
-            </p>
+      <article class="project tilt reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80" alt="Fake UPI Payment Detector">
+        <div class="project-content">
+          <h3>Fake UPI Payment Detector</h3>
+          <p>A smart web-based project designed to help users identify potentially fake or suspicious UPI payment screenshots and transactions.</p>
+          <div class="project-details">
+            <h4>🎯 Problem Statement</h4><p>Fake payment screenshots and fraudulent transaction claims can cause financial losses to shopkeepers and individuals.</p>
+            <h4>💡 Our Solution</h4><p>The system helps users verify payment information and identify suspicious patterns before trusting a payment confirmation.</p>
+            <h4>⚙️ How It Works</h4><p>Users upload payment-related information. The system analyzes the provided details and displays verification indicators.</p>
+            <h4>✨ Key Features</h4>
+            <ul><li>Payment verification interface</li><li>QR code upload support</li><li>Suspicious transaction detection</li><li>User-friendly dashboard</li><li>Fraud awareness information</li></ul>
+            <h4>🛠️ Technologies Used</h4><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h4>📊 Project Status</h4><p>🟢 Currently under development</p>
+            <h4>🚀 Future Scope</h4><p>Future versions can integrate real-time transaction verification APIs and AI-based fraud detection systems.</p>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            <a href="#" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
         </div>
-
-
-        <div class="projects">
-
-            <!-- =========================
-                 PROJECT 1 - UPI DETECTOR
-            ========================== -->
-
-            <div class="project">
-
-                <img
-                    src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80"
-                    alt="Fake UPI Payment Detector">
-
-                <div class="project-content">
-
-                    <h3>Fake UPI Payment Detector</h3>
-
-                    <p>
-                        A smart web-based project designed to help
-                        users identify potentially fake or suspicious
-                        UPI payment screenshots and transactions.
-                    </p>
-
-                    <div class="project-details">
-
-                        <h4>🎯 Problem Statement</h4>
-                        <p>
-                            Fake payment screenshots and fraudulent
-                            transaction claims can cause financial losses
-                            to shopkeepers and individuals.
-                        </p>
-
-
-                        <h4>💡 Our Solution</h4>
-                        <p>
-                            The system helps users verify payment
-                            information and identify suspicious patterns
-                            before trusting a payment confirmation.
-                        </p>
-
-
-                        <h4>⚙️ How It Works</h4>
-                        <p>
-                            Users upload payment-related information.
-                            The system analyzes the provided details and
-                            displays verification indicators.
-                        </p>
-
-
-                        <h4>✨ Key Features</h4>
-
-                        <ul>
-                            <li>Payment verification interface</li>
-                            <li>QR code upload support</li>
-                            <li>Suspicious transaction detection</li>
-                            <li>User-friendly dashboard</li>
-                            <li>Fraud awareness information</li>
-                        </ul>
-
-
-                        <h4>🛠️ Technologies Used</h4>
-
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-
-
-                        <h4>📊 Project Status</h4>
-
-                        <p>
-                            🟢 Currently under development
-                        </p>
-
-
-                        <h4>🚀 Future Scope</h4>
-
-                        <p>
-                            Future versions can integrate real-time
-                            transaction verification APIs and AI-based
-                            fraud detection systems.
-                        </p>
-
-                    </div>
-
-
-                    <div class="project-buttons">
-
-                        <a href="#"
-                           class="btn btn-primary">
-
-                            <i class="fa-solid fa-eye"></i>
-                            Live Demo
-
-                        </a>
-
-
-                        <a href="#"
-                           class="btn btn-secondary">
-
-                            <i class="fa-brands fa-github"></i>
-                            GitHub
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- =========================
-                 PROJECT 2 - DEEPFAKE
-            ========================== -->
-
-            <div class="project">
-
-                <img
-                    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80"
-                    alt="AI Deepfake Detector">
-
-                <div class="project-content">
-
-                    <h3>AI Image & Deepfake Detector</h3>
-
-                    <p>
-                        A web-based awareness and detection project
-                        focused on identifying AI-generated images and
-                        educating users about deepfake technology.
-                    </p>
-
-                    <div class="project-details">
-
-                        <h4>🎯 Problem Statement</h4>
-
-                        <p>
-                            AI-generated images and deepfake content are
-                            becoming increasingly realistic, making it
-                            difficult for users to identify manipulated
-                            digital media.
-                        </p>
-
-
-                        <h4>💡 Our Solution</h4>
-
-                        <p>
-                            This platform provides an image analysis
-                            interface along with educational information
-                            about deepfake detection and online safety.
-                        </p>
-
-
-                        <h4>⚙️ How It Works</h4>
-
-                        <p>
-                            Users can upload an image for analysis and
-                            learn about common indicators that may help
-                            identify manipulated or AI-generated content.
-                        </p>
-
-
-                        <h4>✨ Key Features</h4>
-
-                        <ul>
-                            <li>Image upload interface</li>
-                            <li>AI image detection concept</li>
-                            <li>Deepfake awareness</li>
-                            <li>Safety guidelines</li>
-                            <li>Modern responsive design</li>
-                        </ul>
-
-
-                        <h4>🛠️ Technologies Used</h4>
-
-                        <div class="project-tech">
-
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-
-                        </div>
-
-
-                        <h4>📊 Project Status</h4>
-
-                        <p>
-                            🟢 Active Development
-                        </p>
-
-
-                        <h4>🚀 Future Scope</h4>
-
-                        <p>
-                            Future development can integrate machine
-                            learning models and real AI detection APIs
-                            for more advanced image analysis.
-                        </p>
-
-                    </div>
-
-
-                    <div class="project-buttons">
-
-                        <a href="#"
-                           class="btn btn-primary">
-
-                            <i class="fa-solid fa-eye"></i>
-                            Live Demo
-
-                        </a>
-
-
-                        <a href="#"
-                           class="btn btn-secondary">
-
-                            <i class="fa-brands fa-github"></i>
-                            GitHub
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- =========================
-                 PROJECT 3 - PORTFOLIO
-            ========================== -->
-
-            <div class="project">
-
-                <img
-                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
-                    alt="Personal Portfolio Website">
-
-                <div class="project-content">
-
-                    <h3>Personal Portfolio Website</h3>
-
-                    <p>
-                        A modern responsive portfolio website created
-                        to showcase my skills, projects, learning journey
-                        and contact information.
-                    </p>
-
-
-                    <div class="project-details">
-
-                        <h4>🎯 Problem Statement</h4>
-
-                        <p>
-                            Students and developers need a professional
-                            platform to showcase their skills and projects
-                            online.
-                        </p>
-
-
-                        <h4>💡 Solution</h4>
-
-                        <p>
-                            A clean, responsive and professional personal
-                            portfolio that presents skills and projects
-                            in one place.
-                        </p>
-
-
-                        <h4>✨ Key Features</h4>
-
-                        <ul>
-
-                            <li>Responsive design</li>
-                            <li>Project showcase</li>
-                            <li>Skills section</li>
-                            <li>Contact form integration</li>
-                            <li>Modern user interface</li>
-
-                        </ul>
-
-
-                        <h4>🛠️ Technologies Used</h4>
-
-                        <div class="project-tech">
-
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                            <span>Formspree</span>
-                            <span>GitHub</span>
-
-                        </div>
-
-
-                        <h4>📊 Project Status</h4>
-
-                        <p>
-                            🟢 Live & Continuously Improving
-                        </p>
-
-
-                        <h4>🚀 Future Scope</h4>
-
-                        <p>
-                            Adding animations, dark mode, project filters,
-                            blog functionality and more interactive
-                            features.
-                        </p>
-
-                    </div>
-
-
-                    <div class="project-buttons">
-
-                        <a href="#home"
-                           class="btn btn-primary">
-
-                            <i class="fa-solid fa-eye"></i>
-                            View Website
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
+      </article>
+
+      <article class="project tilt reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="AI Deepfake Detector">
+        <div class="project-content">
+          <h3>AI Image &amp; Deepfake Detector</h3>
+          <p>A web-based awareness and detection project focused on identifying AI-generated images and educating users about deepfake technology.</p>
+          <div class="project-details">
+            <h4>🎯 Problem Statement</h4><p>AI-generated images and deepfake content are becoming increasingly realistic, making it difficult for users to identify manipulated digital media.</p>
+            <h4>💡 Our Solution</h4><p>This platform provides an image analysis interface along with educational information about deepfake detection and online safety.</p>
+            <h4>⚙️ How It Works</h4><p>Users can upload an image for analysis and learn about common indicators that may help identify manipulated or AI-generated content.</p>
+            <h4>✨ Key Features</h4>
+            <ul><li>Image upload interface</li><li>AI image detection concept</li><li>Deepfake awareness</li><li>Safety guidelines</li><li>Modern responsive design</li></ul>
+            <h4>🛠️ Technologies Used</h4><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h4>📊 Project Status</h4><p>🟢 Active Development</p>
+            <h4>🚀 Future Scope</h4><p>Future development can integrate machine learning models and real AI detection APIs for more advanced image analysis.</p>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            <a href="#" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
         </div>
+      </article>
+
+      <article class="project tilt reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Personal Portfolio Website">
+        <div class="project-content">
+          <h3>Personal Portfolio Website</h3>
+          <p>A modern responsive portfolio website created to showcase my skills, projects, learning journey and contact information.</p>
+          <div class="project-details">
+            <h4>🎯 Problem Statement</h4><p>Students and developers need a professional platform to showcase their skills and projects online.</p>
+            <h4>💡 Solution</h4><p>A clean, responsive and professional personal portfolio that presents skills and projects in one place.</p>
+            <h4>✨ Key Features</h4>
+            <ul><li>Responsive design</li><li>Project showcase</li><li>Skills section</li><li>Contact form integration</li><li>Modern user interface</li></ul>
+            <h4>🛠️ Technologies Used</h4><div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            <a href="#" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
 
     </div>
-
+  </div>
 </section>
 
+<section id="contact">
+  <div class="container">
+    <div class="section-title reveal"><h2>Contact Me</h2><p>Have an idea or a question? Send a message and it opens in your email app.</p></div>
+    <form class="contact-form reveal" id="contact-form" novalidate>
+      <div class="form-group"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+      <div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+      <button type="submit" class="btn btn-primary magnetic"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
 
-    
+<footer><p>© <span id="year">2026</span> <span>Vinayk Kumar</span>. All rights reserved.</p></footer>
 
-    <!-- =========================
-         CONTACT SECTION
-    ========================== -->
-
-    <section id="contact">
-
-        <div class="container">
-
-            <div class="section-title">
-
-                <h2>Message Me</h2>
-
-                <p>
-                    Have an idea or want to connect?
-                    Send me a message.
-                </p>
-
-            </div>
-
-
-            <!-- FORMSPREE CONTACT FORM -->
-
-            <form
-                class="contact-form"
-                action="https://formspree.io/f/mqpzweqa"
-                method="POST">
-
-
-                <!-- NAME -->
-
-                <div class="form-group">
-
-                    <label for="name">
-                        Your Name
-                    </label>
-
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        placeholder="Enter your name"
-                        required>
-
-                </div>
-
-
-
-                <!-- EMAIL -->
-
-                <div class="form-group">
-
-                    <label for="email">
-                        Email Address
-                    </label>
-
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Enter your email"
-                        required>
-
-                </div>
-
-
-
-                <!-- MESSAGE -->
-
-                <div class="form-group">
-
-                    <label for="message">
-                        Message
-                    </label>
-
-                    <textarea
-                        id="message"
-                        name="message"
-                        placeholder="Write your message..."
-                        required></textarea>
-
-                </div>
-
-
-
-                <!-- SUBMIT -->
-
-                <button
-                    type="submit"
-                    class="btn btn-primary">
-
-                    <i class="fa-solid fa-paper-plane"></i>
-
-                    Send Message
-
-                </button>
-
-
-            </form>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         FOOTER
-    ========================== -->
-
-    <footer>
-
-        <p>
-            © 2026 Created by
-            <span>Vinayk Kumar</span>.
-            All Rights Reserved.
-        </p>
-
-    </footer>
-
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
 </body>
-
 </html>
