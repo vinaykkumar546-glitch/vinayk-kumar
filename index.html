@@ -1,1 +1,515 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vinayk Kumar — Computer Science Student, Developer and Creator.">
+
+  <title>Vinayk Kumar — Digital Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CINEMATIC SWORD INTRO -->
+  <div class="intro" id="intro">
+
+    <div class="intro-top">
+      <span>VK / PORTFOLIO</span>
+      <span>EST. 2026</span>
+    </div>
+
+    <div class="intro-center">
+
+      <p class="intro-overline">AN EXPERIENCE BEGINS</p>
+
+      <h1>
+        The blade<br>
+        <em>meets the light.</em>
+      </h1>
+
+      <div class="sword-stage">
+
+        <div class="sword-glow"></div>
+
+        <svg class="sword-svg" viewBox="0 0 600 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+          <!-- Blade -->
+          <path class="blade" d="M145 62 L510 46 L535 51 L510 56 L145 68 Z"
+                fill="url(#bladeGradient)" stroke="#D6C18B" stroke-width="1"/>
+
+          <!-- Blade shine -->
+          <path class="blade-shine" d="M150 63 L508 48"
+                stroke="white" stroke-width="1.5" opacity=".8"/>
+
+          <!-- Guard -->
+          <path d="M130 37 Q110 64 130 91"
+                stroke="#C49B50" stroke-width="8" stroke-linecap="round"/>
+
+          <path d="M130 37 Q150 64 130 91"
+                stroke="#E5CA8C" stroke-width="2" stroke-linecap="round"/>
+
+          <!-- Handle -->
+          <rect x="35" y="54" width="95" height="20" rx="8"
+                fill="#76502E" stroke="#D0A65F" stroke-width="2"/>
+
+          <path d="M48 56 L60 72 M65 56 L77 72 M82 56 L94 72 M99 56 L111 72"
+                stroke="#D9B878" stroke-width="2"/>
+
+          <!-- Pommel -->
+          <circle cx="31" cy="64" r="15" fill="#C49B50"/>
+          <circle cx="31" cy="64" r="7" fill="#342A1F"/>
+
+          <defs>
+            <linearGradient id="bladeGradient" x1="145" y1="50" x2="535" y2="70">
+              <stop stop-color="#777777"/>
+              <stop offset=".4" stop-color="#F4F0E7"/>
+              <stop offset=".7" stop-color="#B8B5AC"/>
+              <stop offset="1" stop-color="#E8D9B7"/>
+            </linearGradient>
+          </defs>
+
+        </svg>
+
+        <div class="sheath"></div>
+
+      </div>
+
+      <p class="intro-hindi">तलवार खुल रही है</p>
+      <p class="intro-caption">A NEW PERSPECTIVE IS ABOUT TO UNFOLD</p>
+
+      <button id="enterBtn" class="enter-btn" type="button">
+        ENTER EXPERIENCE <span>↗</span>
+      </button>
+
+    </div>
+
+    <button id="skipIntro" class="skip-intro" type="button">
+      SKIP INTRO
+    </button>
+
+    <div class="intro-bottom">
+      <span>DESIGNED BY VINAYK KUMAR</span>
+      <span>01 — 01</span>
+    </div>
+
+  </div>
+
+
+  <!-- NAVIGATION -->
+  <header class="header">
+
+    <nav class="nav container">
+
+      <a href="#home" class="brand">
+        V<span>K</span>.
+      </a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+
+        <a href="#contact" class="nav-contact">
+          Let's connect <span>↗</span>
+        </a>
+
+        <button class="menu-button" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+
+        <div class="dropdown" id="dropdown" hidden>
+          <p>QUICK ACCESS</p>
+          <a href="#about">About me</a>
+          <a href="#projects">Selected work</a>
+          <a href="#contact">Contact</a>
+          <button id="replayIntro">Replay sword intro</button>
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="container hero-layout">
+
+        <div class="hero-copy">
+
+          <div class="availability">
+            <span class="availability-dot"></span>
+            COMPUTER SCIENCE STUDENT · DEHRADUN, INDIA
+          </div>
+
+          <p class="hero-small">HELLO, I'M VINAYK KUMAR</p>
+
+          <h1>
+            Building ideas.<br>
+            <em>Creating impact.</em>
+          </h1>
+
+          <p class="hero-description">
+            I explore technology, experiment with code and turn
+            curious ideas into meaningful digital experiences.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="button-primary">
+              EXPLORE MY WORK <span>↗</span>
+            </a>
+
+            <a href="#about" class="button-text">
+              MORE ABOUT ME ↓
+            </a>
+          </div>
+
+          <div class="hero-footnote">
+            <span>01</span>
+            <span>LEARNING · BUILDING · IMPROVING</span>
+          </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+          <div class="visual-label">THE CREATIVE MINDSET / 2026</div>
+
+          <div class="visual-circle circle-one"></div>
+          <div class="visual-circle circle-two"></div>
+
+          <div class="visual-art">
+
+            <div class="art-top">
+              <span>VK / 001</span>
+              <span>CREATIVE DEVELOPER</span>
+            </div>
+
+            <div class="art-center">
+              <span class="art-number">01</span>
+              <div class="art-monogram">V<span>K</span></div>
+              <p>THINK DIFFERENTLY.</p>
+              <p>BUILD FEARLESSLY.</p>
+            </div>
+
+            <div class="art-bottom">
+              <span>IDEAS INTO REALITY</span>
+              <span>↗</span>
+            </div>
+
+          </div>
+
+          <div class="floating-note note-one">CREATIVITY <span>✳</span></div>
+          <div class="floating-note note-two">CURIOSITY / 24×7</div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom-line">
+        <span>SCROLL TO DISCOVER</span>
+        <span>↓</span>
+      </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="about section" id="about">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-index">01 / ABOUT</span>
+          <span class="section-side">A LITTLE ABOUT ME</span>
+        </div>
+
+        <div class="about-layout">
+
+          <div class="about-heading">
+            <h2>
+              Not just learning<br>
+              technology.<br>
+              <em>Understanding it.</em>
+            </h2>
+          </div>
+
+          <div class="about-content">
+
+            <p class="about-lead">
+              I'm Vinayk Kumar, a Computer Science and Engineering
+              student interested in building things that solve
+              real problems.
+            </p>
+
+            <p>
+              I am pursuing my B.Tech at Dev Bhoomi Uttarakhand
+              University, Dehradun. My learning journey includes
+              programming, web development, artificial intelligence
+              and cybersecurity.
+            </p>
+
+            <p>
+              I enjoy experimenting with ideas, learning new
+              technologies and improving through practical projects.
+              I believe good technology should be useful,
+              understandable and accessible.
+            </p>
+
+            <div class="about-details">
+              <div>
+                <span>EDUCATION</span>
+                <strong>B.Tech — CSE</strong>
+              </div>
+              <div>
+                <span>LOCATION</span>
+                <strong>Dehradun, India</strong>
+              </div>
+              <div>
+                <span>INTERESTS</span>
+                <strong>AI · Development · Security</strong>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-index">02 / SKILLS</span>
+          <span class="section-side">TOOLS I WORK WITH</span>
+        </div>
+
+        <div class="skills-intro">
+          <h2>
+            The foundation<br>
+            of <em>what I create.</em>
+          </h2>
+
+          <p>
+            Every skill starts with curiosity and grows through
+            consistent practice.
+          </p>
+        </div>
+
+        <div class="skill-grid">
+
+          <article class="skill-card">
+            <span>01 / WEB</span>
+            <h3>HTML & CSS</h3>
+            <p>Structuring and styling responsive web experiences.</p>
+            <div class="skill-line"><i style="width:75%"></i></div>
+          </article>
+
+          <article class="skill-card">
+            <span>02 / PROGRAMMING</span>
+            <h3>C Programming</h3>
+            <p>Building programming fundamentals and logical thinking.</p>
+            <div class="skill-line"><i style="width:55%"></i></div>
+          </article>
+
+          <article class="skill-card">
+            <span>03 / PROGRAMMING</span>
+            <h3>Python</h3>
+            <p>Exploring automation, programming and problem solving.</p>
+            <div class="skill-line"><i style="width:55%"></i></div>
+          </article>
+
+          <article class="skill-card">
+            <span>04 / DESIGN</span>
+            <h3>UI & Presentation</h3>
+            <p>Creating clear interfaces and communicating ideas.</p>
+            <div class="skill-line"><i style="width:65%"></i></div>
+          </article>
+
+        </div>
+
+        <p class="skill-note">
+          SKILL LEVELS ARE APPROXIMATE SELF-ASSESSMENTS, NOT TEST SCORES.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-index">03 / PROJECTS</span>
+          <span class="section-side">A SELECTION OF MY WORK</span>
+        </div>
+
+        <div class="projects-intro">
+          <h2>
+            Ideas worth<br>
+            <em>bringing to life.</em>
+          </h2>
+
+          <p>
+            A few projects and concepts from my journey
+            into technology.
+          </p>
+        </div>
+
+
+        <article class="project-card">
+
+          <div class="project-visual project-upi">
+            <span class="project-number">PROJECT 01</span>
+            <div class="project-big-symbol">₹</div>
+            <span class="project-visual-caption">DIGITAL TRUST / 001</span>
+          </div>
+
+          <div class="project-description">
+            <span class="project-category">FINTECH · DIGITAL SAFETY</span>
+            <h3>UPI Shield Pro</h3>
+            <p>
+              A project focused on digital payment awareness
+              and helping users recognise suspicious UPI
+              payment activity.
+            </p>
+            <div class="project-tags">
+              <span>FLUTTER</span>
+              <span>DART</span>
+              <span>APP DEVELOPMENT</span>
+            </div>
+          </div>
+
+        </article>
+
+
+        <article class="project-card reverse">
+
+          <div class="project-visual project-ai">
+            <span class="project-number">PROJECT 02</span>
+            <div class="project-big-symbol">AI.</div>
+            <span class="project-visual-caption">ARTIFICIAL INTELLIGENCE / 002</span>
+          </div>
+
+          <div class="project-description">
+            <span class="project-category">AI · DIGITAL AWARENESS</span>
+            <h3>AI Image & Deepfake Detector</h3>
+            <p>
+              An exploration of AI-generated images and manipulated
+              media, with a focus on digital awareness and
+              authenticity.
+            </p>
+            <div class="project-tags">
+              <span>PYTHON</span>
+              <span>AI</span>
+              <span>RESEARCH</span>
+            </div>
+          </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-visual project-web">
+            <span class="project-number">PROJECT 03</span>
+            <div class="project-big-symbol">&lt;/&gt;</div>
+            <span class="project-visual-caption">WEB DEVELOPMENT / 003</span>
+          </div>
+
+          <div class="project-description">
+            <span class="project-category">WEB · PERSONAL</span>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A personal digital space to present my journey,
+              technical interests, projects and creative approach
+              to development.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JAVASCRIPT</span>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+      <div class="container contact-layout">
+
+        <div>
+          <span class="section-index">04 / CONTACT</span>
+
+          <h2>
+            Let's make<br>
+            something <em>matter.</em>
+          </h2>
+
+          <p>
+            Have an interesting idea, a project or an opportunity?
+            Let's start a conversation.
+          </p>
+        </div>
+
+        <div class="contact-panel">
+          <span>OPEN TO CONNECTIONS</span>
+          <h3>Good ideas begin with a conversation.</h3>
+          <a href="mailto:your-vinaykkumar546@gmail.com">
+            SAY HELLO <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#home" class="brand">V<span>K</span>.</a>
+      <p>Made with curiosity and code.</p>
+      <span>© <span id="year"></span> VINAYK KUMAR</span>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
